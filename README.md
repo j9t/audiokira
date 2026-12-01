@@ -1,6 +1,6 @@
 # Audiokira (Beta)
 
-[![GitHub Sponsors](https://badgen.net/static/Support/Open%20Source/cyan)](https://github.com/sponsors/j9t)
+<!-- [![GitHub Sponsors](https://badgen.net/static/Support/Open%20Source/cyan)](https://github.com/sponsors/j9t) --> [![Releases limited in December—consider supporting the maintainer](https://badgen.net/static/Releases%20limited%20in%20December/Maintainer%20is%20underfunded/red)](https://github.com/sponsors/j9t)
 
 Audiokira (¬Akira) is a browser-based audio frequency editor. It removes recurring frequency patterns—like electrical hum, HVAC noise, or tonal interference—from audio and video files, without uploading anything to a server.
 
